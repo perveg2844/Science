@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Home-Ecommerce</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- navbar start -->
+    <nav class="navbar navbar-expand-lg bg-primary-subtle">
+        <div class="container">
+            <a class="navbar-brand" href="index.html"></a>
+            <img src="image/logo.png" alt="logo">
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link" aria-current="page" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="product.html">Product</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="product-details.html">Product-Details</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="signup.html">Sign up</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="login.html">Login</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                            aria-expanded="false">
+                            More
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li>
+                                <a class="dropdown-item" href="#">My Account</a>
+                            </li>
+                            <li>
+                                <a class="dropdown-item" href="#">Wishlist</a>
+                            </li>
+                            <li>
+                                <hr class="dropdown-divider">
+                            </li>
+                            <li>
+                                <a class="dropdown-item" href="login.html">Login</a>
+                            </li>
+                            <li>
+                                <a class="dropdown-item" href="signup.html">Register</a>
+                            </li>
+                        </ul>
+                    </li>
+
+                </ul>
+                <form class="d-flex" role="search">
+                    <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search" />
+                    <button class="btn btn-outline-success" type="submit">Search</button>
+                    <button class="btn btn-outline-success w-50" type="submit">Add to Cart</button>
+                </form>
+            </div>
+        </div>
+    </nav>
+    <!-- navbar end-->
+
+    <!-- breadcrump start  -->
+    <nav aria-label="breadcrumb">
+        <ol class="breadcrumb">
+            <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+            <li class="breadcrumb-item active" aria-current="page">Products</li>
+        </ol>
+    </nav>
+
+    <!-- breadcrump end -->
+    <Section>
+        <h2 class="text-center "><span class="border border-3 border-start-0 border-end-0 border-top-0 px-3 rounded">
+                Products</span></h2>
+        <div class="container">
+            <div class="row">
+                <div class="col-4">
+                    <h2 class="text-center "><span
+                            class="border border-3 border-start-0 border-end-0 border-top-0 px-3"> Catagory</span></h2>
+                    <div class="products">
+                        <div class="accordion accordion-flush" id="accordionFlushExample">
+                            <div class="accordion-item">
+                                <h2 class="accordion-header">
+                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                        data-bs-target="#flush-collapseOne" aria-expanded="false"
+                                        aria-controls="flush-collapseOne">
+                                        Mens Fasion
+                                    </button>
+                                </h2>
+                                <div id="flush-collapseOne" class="accordion-collapse collapse"
+                                    data-bs-parent="#accordionFlushExample">
+                                    <div class="accordion-body">
+                                        <ul>
+                                            <li>Pant</li>
+                                            <li>Shirt</li>
+                                            <li>Smart Watch</li>
+                                            <li>Shoes</li>
+                                        </ul>
+
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="accordion-item">
+                                <h2 class="accordion-header">
+                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                        data-bs-target="#flush-collapseTwo" aria-expanded="false"
+                                        aria-controls="flush-collapseTwo">
+                                        Womens Fasion
+                                    </button>
+                                    </button>
+                                </h2>
+                                <div id="flush-collapseTwo" class="accordion-collapse collapse"
+                                    data-bs-parent="#accordionFlushExample">
+                                    <div class="accordion-body">
+                                        <ul>
+                                            <li>Pant</li>
+                                            <li>Shirt</li>
+                                            <li>Smart Watch</li>
+                                            <li>Shoes</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="accordion-item">
+                                <h2 class="accordion-header">
+                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                        data-bs-target="#flush-collapseThree" aria-expanded="false"
+                                        aria-controls="flush-collapseThree">
+                                        Home and Accessorias
+                                    </button>
+                                </h2>
+                                <div id="flush-collapseThree" class="accordion-collapse collapse"
+                                    data-bs-parent="#accordionFlushExample">
+                                    <div class="accordion-body">
+                                        <ul>
+                                            <li>Pant</li>
+                                            <li>Shirt</li>
+                                            <li>Smart Watch</li>
+                                            <li>Shoes</li>
+                                        </ul>
+
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="col-8">
+                    <div class="row">
+                        <section class="container pt-5">
+
+                            <div class="row gy-4">
+                                <div class="col-sm-6 col-lg-3">
+                                    <div class="card text-center">
+                                        <img src="image/mobile.png" class="card-img-top" alt="img-fluid">
+                                        <div class="card-body">
+                                            <h4 class="Google Pixel-9">Google</h4>
+                                            <p>Price: BDT 90000</p>
+                                            <a href="#" class="btn btn-outline-success d-block">Ad to Cart</a>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="col-sm-6 col-lg-3">
+                                    <div class="card text-center">
+                                        <img src="image/mobile.png" class="card-img-top" alt="img-fluid">
+                                        <div class="card-body">
+                                            <h4 class="Google Pixel-9">Google</h4>
+                                            <p>Price: BDT 90000</p>
+                                            <a href="#" class="btn btn-outline-success d-block">Ad to Cart</a>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-sm-6 col-lg-3">
+                                    <div class="card text-center">
+                                        <img src="image/mobile.png" class="card-img-top" alt="img-fluid">
+                                        <div class="card-body">
+                                            <h4 class="Google Pixel-9">Google</h4>
+                                            <p>Price: BDT 90000</p>
+                                            <a href="#" class="btn btn-outline-success d-block">Ad to Cart</a>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-sm-6 col-lg-3">
+                                    <div class="card text-center">
+                                        <img src="image/mobile.png" class="card-img-top" alt="img-fluid">
+                                        <div class="card-body">
+                                            <h4 class="Google Pixel-9">Google</h4>
+                                            <p>Price: BDT 90000</p>
+                                            <a href="#" class="btn btn-outline-success d-block">Ad to Cart</a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </section>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </Section>
+    <!-- Footer Row start-->
+    <footer class="text-center bg-info mt-3 py-1">
+        <p>&copy;Copyright 2025@ Pickaboo All Right Reserved!</p>
+        <p id="clock">
+        </p>
+    </footer>
+    <!-- Footer Row start-->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+
+</html>
