@@ -1,0 +1,33 @@
+/*navbar start*/
+.lopgoImg{
+    height: 40px;
+}
+.navbar .nav-link {
+color: white;
+background: teal;
+margin: 5px;
+border-radius: 10px;
+}
+.navbar .nav-link:hover{
+    color: yellow;
+    background-color: green;
+    border-radius: 2px;
+    border-radius: 10px;
+}
+.navbar .nav-link.active{
+    color: yellow;
+    background-color: green;
+    border-radius: 2px;
+    border-radius: 10px;
+}
+/*navbar end*/
+
+.products-1{
+   transition: .5s all;
+}
+.products-1:hover{
+    transform: scale(1.4);
+}
+.product-details{
+    overflow: hidden;
+}
